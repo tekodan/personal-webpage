@@ -39,7 +39,7 @@ const Card = ({ title, description, imgSrc, href, tech, company, year }) => (
           )}
         </h2>
         {(company || year) && (
-          <p className="mb-3 text-sm text-white/55">
+          <p className="mb-3 text-sm text-white/70">
             {company}
             {company && year && ' · '}
             {year}
@@ -50,7 +50,7 @@ const Card = ({ title, description, imgSrc, href, tech, company, year }) => (
           {tech?.map((t) => (
             <span
               key={t}
-              className="bg-brand-bronze-500/15 text-brand-cream-200 ring-brand-bronze-500/30 rounded-full px-3 py-1 text-xs font-medium ring-1 ring-inset"
+              className="bg-brand-lime-500/15 text-brand-cream-200 ring-brand-lime-500/30 rounded-full px-3 py-1 text-xs font-medium ring-1 ring-inset"
             >
               {t}
             </span>

@@ -16,9 +16,9 @@ const Header = () => {
           <Image
             src={siteMetadata.siteLogo}
             alt={`${siteMetadata.headerTitle} logo`}
-            width={760}
-            height={320}
-            className="h-auto w-24 sm:w-28 md:w-32"
+            width={500}
+            height={73}
+            className="h-auto w-40 sm:w-48 md:w-60"
             priority
           />
         </Link>
@@ -42,16 +42,10 @@ const Header = () => {
 
         <div className="hidden shrink-0 items-center gap-3 sm:flex">
           <Link
-            href="/about"
-            className="text-brand-cream-100 hover:text-brand-bronze-400 text-sm font-medium transition duration-200 ease-out"
+            href={`mailto:${siteMetadata.email}`}
+            className="bg-brand-olive-500 hover:bg-brand-olive-400 border-brand-olive-400 border px-4 py-2 text-sm font-medium text-white transition duration-200 ease-out"
           >
-            Log in
-          </Link>
-          <Link
-            href="/about"
-            className="bg-brand-slate-500 hover:bg-brand-slate-400 border-brand-slate-400 border px-4 py-2 text-sm font-medium text-white transition duration-200 ease-out"
-          >
-            Get Started
+            Let's talk
           </Link>
         </div>
       </div>

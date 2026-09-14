@@ -9,7 +9,7 @@ import { notFound } from 'next/navigation'
 export const metadata = genPageMetadata({
   title: 'About',
   description:
-    'Dani Alvarez — AI Full-Stack Developer with 14+ years building AI-native products: RAG pipelines, agentic systems, and production-grade full-stack platforms. Independent contractor, remote-first.',
+    'Dani Alvarez — AI Full-Stack Developer with 14+ years engineering production software, now building production-grade AI: RAG pipelines, agentic systems, and full-stack platforms. Independent contractor, remote-first.',
 })
 
 export default function Page() {

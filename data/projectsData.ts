@@ -29,7 +29,7 @@ const projectsData: Project[] = [
     company: 'Blue Star Group',
     key_project: true,
     description:
-      'Implementation of the e-commerce platform under a "Phygital" strategy for the leading accessory brand in LATAM. Integration of 800+ physical stores with the digital channel and optimization for high-demand events like Hot Sale.',
+      'Implementation of the e-commerce platform under a "Phygital" strategy for the leading accessory brand in LATAM. Integration of 11 physical stores with the digital channel and optimization for high-demand events like Hot Sale.',
     href: 'https://todomoda.com',
     tech: ['Adobe Commerce', 'Magento', 'PHP', 'MySQL', 'Redis'],
   },

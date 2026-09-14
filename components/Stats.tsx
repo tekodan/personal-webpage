@@ -78,16 +78,16 @@ export default function Stats({ items }: StatsProps) {
   return (
     <section className="py-16 md:py-20">
       <div className="mx-auto max-w-6xl px-6 sm:px-8 xl:px-10">
-        <h2 className="text-center text-xs font-medium tracking-[0.3em] text-white/50 uppercase md:text-sm">
+        <h2 className="text-center text-xs font-semibold tracking-[0.3em] text-white/70 uppercase md:text-sm">
           Key Highlights
         </h2>
         <div ref={ref} className="mt-10 grid grid-cols-2 gap-6 md:mt-12 md:grid-cols-4 md:gap-10">
           {items.map((item) => (
             <div key={item.label} className="flex flex-col items-center text-center">
-              <div className="text-accent text-4xl font-light tracking-tight md:text-5xl">
+              <div className="text-accent text-5xl font-light tracking-tight md:text-6xl">
                 <StatNumber value={item.value} suffix={item.suffix} start={visible} />
               </div>
-              <p className="mt-2 text-[10px] tracking-[0.25em] text-white/55 uppercase md:text-xs">
+              <p className="mt-3 text-xs tracking-[0.25em] text-white/70 uppercase md:text-sm">
                 {item.label}
               </p>
             </div>

@@ -51,7 +51,7 @@ export default function AuthorLayout({ children, content }: Props) {
                   <div className="mt-4 space-y-4">
                     {skills.map((cat) => (
                       <div key={cat.category}>
-                        <p className="text-brand-bronze-400/80 mb-1.5 text-[10px] tracking-[0.15em] uppercase">
+                        <p className="text-brand-lime-400/80 mb-1.5 text-[10px] tracking-[0.15em] uppercase">
                           {cat.category}
                         </p>
                         <div className="flex flex-wrap gap-1">

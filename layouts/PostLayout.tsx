@@ -79,7 +79,7 @@ export default function PostLayout({ content, authorDetails, next, prev, childre
                           {author.twitter && (
                             <Link
                               href={author.twitter}
-                              className="text-accent hover:text-brand-bronze-300"
+                              className="text-accent hover:text-brand-lime-300"
                             >
                               {author.twitter
                                 .replace('https://twitter.com/', '@')
@@ -127,7 +127,7 @@ export default function PostLayout({ content, authorDetails, next, prev, childre
                         <h2 className="text-xs tracking-wide text-white/55 uppercase">
                           Previous Article
                         </h2>
-                        <div className="text-accent hover:text-brand-bronze-300">
+                        <div className="text-accent hover:text-brand-lime-300">
                           <Link href={`/${prev.path}`}>{prev.title}</Link>
                         </div>
                       </div>
@@ -137,7 +137,7 @@ export default function PostLayout({ content, authorDetails, next, prev, childre
                         <h2 className="text-xs tracking-wide text-white/55 uppercase">
                           Next Article
                         </h2>
-                        <div className="text-accent hover:text-brand-bronze-300">
+                        <div className="text-accent hover:text-brand-lime-300">
                           <Link href={`/${next.path}`}>{next.title}</Link>
                         </div>
                       </div>
@@ -148,7 +148,7 @@ export default function PostLayout({ content, authorDetails, next, prev, childre
               <div className="pt-4 xl:pt-8">
                 <Link
                   href={`/${basePath}`}
-                  className="text-accent hover:text-brand-bronze-300"
+                  className="text-accent hover:text-brand-lime-300"
                   aria-label="Back to the blog"
                 >
                   &larr; Back to the blog

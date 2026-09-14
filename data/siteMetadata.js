@@ -4,18 +4,17 @@ const siteMetadata = {
   author: 'Dani Alvarez',
   headerTitle: 'Dani Alvarez',
   description:
-    'AI Full-Stack Developer with 14+ years building AI-native products end to end — RAG pipelines, agentic systems, and production-grade full-stack platforms.',
+    'AI Full-Stack Developer with 14+ years engineering production software — now building production-grade AI: RAG pipelines, agentic systems, and full-stack apps.',
   language: 'en-us',
   theme: 'system', // system, dark or light
   siteUrl: 'https://danialvarez.com',
   siteRepo: 'https://github.com/tekodan/danialvarez.com',
-  siteLogo: `${process.env.BASE_PATH || ''}/static/images/isotype.png`,
+  siteLogo: `${process.env.BASE_PATH || ''}/static/images/danialvarez-logo.png`,
   socialBanner: `${process.env.BASE_PATH || ''}/static/images/twitter-card.png`,
-  email: 'tekodan@gmail.com',
+  email: 'danialvarezdev@proton.me',
   github: 'https://github.com/tekodan',
   linkedin: 'https://www.linkedin.com/in/dani-alvarez/',
   telegram: 'https://t.me/danialvarezdev',
-  bluesky: 'https://bsky.app/',
   locale: 'en-US',
   // set to true if you want a navbar fixed to the top
   stickyNav: false,

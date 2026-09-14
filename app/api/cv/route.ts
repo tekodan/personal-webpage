@@ -199,7 +199,7 @@ ${renderCertifications(certifications)}
 ## Languages
 
 Spanish — Native
-English — B2 (professional working proficiency)
+English — Professional Working Proficiency
 
 ---
 

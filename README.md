@@ -1,6 +1,6 @@
 # danialvarez.com
 
-Personal website and blog of **Dani Alvarez** — AI Full-Stack Developer with 14+ years building AI-native products end to end: RAG pipelines, agentic systems, and production-grade full-stack platforms.
+Personal website and blog of **Dani Alvarez** — AI Full-Stack Developer with 14+ years building production software, now shipping AI-native products: RAG pipelines, agentic systems, and production-grade full-stack platforms.
 
 Built with **Next.js 15**, **Tailwind CSS 4**, and **Contentlayer** for MDX content.
 

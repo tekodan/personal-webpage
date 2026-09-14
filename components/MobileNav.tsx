@@ -36,7 +36,7 @@ const MobileNav = () => {
         aria-hidden={navShow}
         tabIndex={navShow ? -1 : 0}
         onClick={onToggleNav}
-        className={`bg-brand-slate-500 border-brand-slate-400 text-brand-cream-100 fixed top-3 right-3 z-50 flex h-11 w-11 items-center justify-center rounded-sm border shadow-lg sm:hidden ${
+        className={`bg-brand-olive-500 border-brand-olive-400 text-brand-cream-100 fixed top-3 right-3 z-50 flex h-11 w-11 items-center justify-center rounded-sm border shadow-lg sm:hidden ${
           navShow ? 'pointer-events-none invisible' : ''
         }`}
       >
@@ -100,7 +100,7 @@ const MobileNav = () => {
                 </nav>
 
                 <button
-                  className="bg-brand-slate-500 focus:outline-accent border-brand-slate-400 text-brand-cream-100 fixed top-3 right-3 z-80 flex h-11 w-11 items-center justify-center rounded-sm border"
+                  className="bg-brand-olive-500 focus:outline-accent border-brand-olive-400 text-brand-cream-100 fixed top-3 right-3 z-80 flex h-11 w-11 items-center justify-center rounded-sm border"
                   aria-label="Close menu"
                   onClick={onToggleNav}
                 >

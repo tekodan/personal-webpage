@@ -383,7 +383,7 @@ export function CVDocument({ author }: { author: CVAuthor }) {
         <View style={s.section}>
           <SectionLabel>Languages</SectionLabel>
           <Text style={s.paragraph}>
-            Spanish — Native · English — B2 (professional working proficiency)
+            Spanish — Native · English — Professional Working Proficiency
           </Text>
         </View>
 

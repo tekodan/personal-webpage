@@ -12,55 +12,55 @@
     'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
 
   /* ─────────────────────────────────────────────────────────────
-     Dani A. brand palette — dari-Ai template (bronze + slate)
-     #121212 bg · #1E1E1E elev · #2C3E50 accent-blue ·
-     #A6A6A6 muted · #E6E6E6 text · #CD7F32 bronze
+     code. brand palette — Apple-black + lime accent
+     #0A0A0A bg · #141414 elev · #C5D925 accent ·
+     #B8B8BC muted · #F5F5F7 text · #C5D925 lime
      ───────────────────────────────────────────────────────────── */
 
-  /* Primary scale — slate/blue (was honey/amber) */
-  --color-primary-50: #f3f6f8;
-  --color-primary-100: #e2eaf0;
-  --color-primary-200: #bcccd6;
-  --color-primary-300: #88a0b3;
-  --color-primary-400: #557390;
-  --color-primary-500: #2c3e50;
-  --color-primary-600: #25354a;
-  --color-primary-700: #1c2937;
-  --color-primary-800: #131c25;
-  --color-primary-900: #0a1014;
-  --color-primary-950: #050709;
+  /* Primary scale — light neutrals (readable on near-black bg) */
+  --color-primary-50: #3a3a3c;
+  --color-primary-100: #4c4c4e;
+  --color-primary-200: #6e6e73;
+  --color-primary-300: #86868b;
+  --color-primary-400: #b0b0b5;
+  --color-primary-500: #d4d4d9;
+  --color-primary-600: #f5f5f7;
+  --color-primary-700: #ffffff;
+  --color-primary-800: #ffffff;
+  --color-primary-900: #ffffff;
+  --color-primary-950: #ffffff;
 
-  /* Brand accent — slate-blue for CTAs, bronze for highlights */
-  --color-accent: #cd7f32;
-  --color-accent-dim: #2c3e50;
-  --color-on-accent: #e6e6e6;
+  /* Brand accent — lime for CTAs */
+  --color-accent: #c5d925;
+  --color-accent-dim: #1c1c1e;
+  --color-on-accent: #0a0a0a;
 
-  /* Brand backgrounds — three levels of dark from the template */
-  --color-brand-void: #0a0a0a;
-  --color-brand-deep: #121212;
-  --color-brand-base: #121212;
-  --color-brand-elev: #1e1e1e;
-  --color-brand-card: #1e1e1e;
-  --color-brand-line: #2a2a2a;
+  /* Brand backgrounds — Apple near-black */
+  --color-brand-void: #050505;
+  --color-brand-deep: #0a0a0a;
+  --color-brand-base: #0a0a0a;
+  --color-brand-elev: #141414;
+  --color-brand-card: #1c1c1e;
+  --color-brand-line: #2c2c2e;
 
-  /* Brand bronze — copper/bronze highlight scale */
-  --color-brand-bronze-700: #6b4318;
-  --color-brand-bronze-600: #8c5a23;
-  --color-brand-bronze-500: #a96b29;
-  --color-brand-bronze-400: #cd7f32;
-  --color-brand-bronze-300: #d99450;
+  /* Brand lime — highlight scale */
+  --color-brand-lime-700: #7a8a1a;
+  --color-brand-lime-600: #94a61e;
+  --color-brand-lime-500: #b0c221;
+  --color-brand-lime-400: #c5d925;
+  --color-brand-lime-300: #d4e34a;
 
-  /* Brand slate — for CTAs and dark accents */
-  --color-brand-slate-700: #1c2937;
-  --color-brand-slate-600: #25354a;
-  --color-brand-slate-500: #2c3e50;
-  --color-brand-slate-400: #3b5168;
-  --color-brand-slate-300: #557390;
+  /* Brand olive — repurposed as dark-gray neutral buttons */
+  --color-brand-olive-700: #0e0e0e;
+  --color-brand-olive-600: #141414;
+  --color-brand-olive-500: #1d1d1f;
+  --color-brand-olive-400: #2c2c2e;
+  --color-brand-olive-300: #3a3a3c;
 
-  /* Brand text tones — light + medium grays from template */
-  --color-brand-cream-100: #e6e6e6;
-  --color-brand-cream-200: #a6a6a6;
-  --color-brand-cream-300: #8a8a8a;
+  /* Brand text tones — Apple grays, all ≥4.5:1 on #0A0A0A */
+  --color-brand-cream-100: #f5f5f7;
+  --color-brand-cream-200: #b8b8bc;
+  --color-brand-cream-300: #86868b;
 
   --color-gray-50: oklch(0.97 0.005 80);
   --color-gray-100: oklch(0.92 0.007 80);
@@ -96,7 +96,7 @@
   ::before,
   ::backdrop,
   ::file-selector-button {
-    border-color: color-mix(in srgb, var(--color-gray-700) 60%, transparent);
+    border-color: color-mix(in srgb, var(--color-brand-line) 60%, transparent);
   }
 
   a,
@@ -112,7 +112,7 @@
   }
 }
 
-/* Konami easter egg: ambient bronze pulse */
+/* Konami easter egg: ambient lime pulse */
 body.dev-unlocked {
   caret-color: var(--color-accent);
 }
@@ -124,8 +124,8 @@ body.dev-unlocked::before {
   pointer-events: none;
   background: repeating-linear-gradient(
     to bottom,
-    rgba(205, 127, 50, 0.04) 0px,
-    rgba(205, 127, 50, 0.04) 1px,
+    rgba(197, 217, 37, 0.04) 0px,
+    rgba(197, 217, 37, 0.04) 1px,
     transparent 1px,
     transparent 3px
   );
@@ -146,10 +146,10 @@ body.dev-unlocked::before {
     & a {
       color: var(--color-accent);
       &:hover {
-        color: var(--color-brand-bronze-300);
+        color: var(--color-brand-lime-300);
       }
       & code {
-        color: var(--color-brand-bronze-300);
+        color: var(--color-brand-lime-300);
       }
     }
     & :where(h1, h2) {
@@ -160,7 +160,7 @@ body.dev-unlocked::before {
       font-weight: 600;
     }
     & :where(code):not(pre code) {
-      color: var(--color-brand-slate-400);
+      color: var(--color-brand-olive-400);
     }
   }
 
@@ -168,10 +168,10 @@ body.dev-unlocked::before {
     & a {
       color: var(--color-accent);
       &:hover {
-        color: var(--color-brand-bronze-300);
+        color: var(--color-brand-lime-300);
       }
       & code {
-        color: var(--color-brand-bronze-300);
+        color: var(--color-brand-lime-300);
       }
     }
     & :where(h1, h2, h3, h4, h5, h6) {
@@ -189,7 +189,7 @@ body.dev-unlocked::before {
 }
 
 .footnotes {
-  @apply mt-12 border-t border-[#2a2a2a] pt-8;
+  @apply mt-12 border-t border-[#5c5930] pt-8;
 }
 
 .data-footnote-backref {
@@ -264,7 +264,7 @@ input:-webkit-autofill:focus {
 .skill-inline li + li::before {
   content: '·';
   margin: 0 0.5rem 0 0.1rem;
-  color: var(--color-brand-bronze-400);
+  color: var(--color-brand-lime-400);
 }
 
 .dark .skill-inline {
@@ -272,7 +272,7 @@ input:-webkit-autofill:focus {
 }
 
 .dark .skill-inline li + li::before {
-  color: var(--color-brand-bronze-400);
+  color: var(--color-brand-lime-400);
 }
 
 @keyframes fade-up {
@@ -313,7 +313,7 @@ input:-webkit-autofill:focus {
     line-height: 1.72;
   }
 
-  /* Card surface refactor — teal-elevated, copper borders */
+  /* Card surface refactor — olive-elevated, lime borders */
   .surface-card {
     border: 1px solid color-mix(in srgb, var(--color-brand-line) 80%, transparent);
     background: color-mix(in srgb, var(--color-brand-card) 88%, transparent);
@@ -324,7 +324,7 @@ input:-webkit-autofill:focus {
     background: color-mix(in srgb, var(--color-brand-elev) 72%, transparent);
   }
 
-  /* Hero grain: bronze specks instead of white */
+  /* Hero grain: lime specks instead of white */
   .hero-grain::before {
     content: '';
     position: absolute;
@@ -332,7 +332,7 @@ input:-webkit-autofill:focus {
     pointer-events: none;
     opacity: 0.06;
     mix-blend-mode: soft-light;
-    background-image: radial-gradient(circle at 1px 1px, rgb(205 127 50 / 0.3) 1px, transparent 0);
+    background-image: radial-gradient(circle at 1px 1px, rgb(197 217 37 / 0.3) 1px, transparent 0);
     background-size: 4px 4px;
   }
 
@@ -364,17 +364,17 @@ input:-webkit-autofill:focus {
     box-shadow: 0 8px 24px -14px rgb(0 0 0 / 0.55);
   }
 
-  /* Brand header — flat dark with bronze hairline (dani-Ai template) */
+  /* Brand header — near-black with lime hairline (code. logo) */
   .brand-header-bg {
     background-color: var(--color-brand-deep);
     background-image:
-      radial-gradient(circle at 20% 20%, rgba(205, 127, 50, 0.04) 0%, transparent 55%),
-      radial-gradient(circle at 80% 70%, rgba(44, 62, 80, 0.18) 0%, transparent 55%);
+      radial-gradient(circle at 20% 140%, rgba(197, 217, 37, 0.06) 0%, transparent 55%),
+      linear-gradient(180deg, rgba(197, 217, 37, 0.02) 0%, transparent 100%);
   }
 
-  /* Brand bronze bar — replaces copper bar; solid bronze with subtle sheen */
-  .brand-copper-bar {
-    background-color: var(--color-brand-bronze-400);
+  /* Brand lime bar — solid lime with subtle sheen */
+  .brand-lime-bar {
+    background-color: var(--color-brand-lime-400);
     background-image: linear-gradient(
       180deg,
       rgba(255, 255, 255, 0.06) 0%,
@@ -382,12 +382,12 @@ input:-webkit-autofill:focus {
     );
   }
 
-  /* Brand footer — flat dark with bronze hairline (no mosaic) */
+  /* Brand footer — near-black with soft lime hairline */
   .brand-mosaic-footer {
     background-color: var(--color-brand-deep);
     background-image:
-      linear-gradient(180deg, rgba(205, 127, 50, 0.05) 0%, transparent 60%),
-      radial-gradient(circle at 50% 0%, rgba(44, 62, 80, 0.15) 0%, transparent 70%);
+      linear-gradient(180deg, rgba(197, 217, 37, 0.05) 0%, transparent 60%),
+      radial-gradient(circle at 50% 0%, rgba(28, 28, 30, 0.6) 0%, transparent 70%);
   }
 
   .brand-menu-link {
@@ -401,25 +401,25 @@ input:-webkit-autofill:focus {
       text-shadow 180ms ease;
   }
   .brand-menu-link:hover {
-    color: var(--color-brand-bronze-400);
-    text-shadow: 0 0 10px rgba(205, 127, 50, 0.3);
+    color: var(--color-brand-lime-400);
+    text-shadow: 0 0 10px rgba(197, 217, 37, 0.3);
   }
 
   .brand-cream-text {
     color: var(--color-brand-cream-100);
   }
 
-  /* Brand section backdrop — flat #121212 with very subtle bronze glow */
+  /* Brand section backdrop — flat #3D3A0E with very subtle lime glow */
   .brand-section-bg {
     background-color: var(--color-brand-deep);
     background-image: radial-gradient(
       ellipse 1200px 500px at 50% -10%,
-      rgba(205, 127, 50, 0.06),
+      rgba(197, 217, 37, 0.06),
       transparent
     );
   }
 
-  /* Brand chip — small uppercase eyebrow label, bronze */
+  /* Brand chip — small uppercase eyebrow label, lime */
   .brand-chip {
     display: inline-flex;
     align-items: center;
@@ -429,9 +429,9 @@ input:-webkit-autofill:focus {
     font-size: 0.7rem;
     letter-spacing: 0.25em;
     text-transform: uppercase;
-    color: var(--color-brand-bronze-400);
-    background: color-mix(in srgb, var(--color-brand-bronze-500) 18%, transparent);
-    border: 1px solid color-mix(in srgb, var(--color-brand-bronze-400) 45%, transparent);
+    color: var(--color-brand-lime-400);
+    background: color-mix(in srgb, var(--color-brand-lime-500) 18%, transparent);
+    border: 1px solid color-mix(in srgb, var(--color-brand-lime-400) 45%, transparent);
   }
 }
 
