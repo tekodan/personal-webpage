@@ -16,7 +16,7 @@ export default function Footer() {
           <SocialIcon kind="telegram" href={telegram} size={5} />
         </div>
         <p className="text-brand-cream-200 text-center text-sm tracking-wide">
-          © 2027 Dani A. — Full Stack AI Developer. All rights reserved.
+          © {new Date().getFullYear()} Dani A. — Full Stack AI Developer. All rights reserved.
         </p>
       </div>
     </footer>
